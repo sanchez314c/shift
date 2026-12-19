@@ -1,3 +1,6 @@
+> **IN PROGRESS. USE AT YOUR OWN RISK.**
+> This project is unfinished and changes without notice.
+
 # SHIFT — Transform From Within
 
 SHIFT is an AI-powered personal transformation tool built on structured NLP and hypnotherapy protocols. Users go through a 16-question Belief Scanner that maps limiting beliefs across 6 life categories, then work through protocol-driven transformation sessions guided in real time by an AI practitioner powered by Z.AI GLm-5.
